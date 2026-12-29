@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>90+ 比赛中心</title>
+    <link rel="stylesheet" href="/assets/app.css" />
+    <script src="/assets/app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <canvas class="pointer-trail-canvas" aria-hidden="true"></canvas>
+      <aside class="sidebar" aria-label="主导航">
+        <a class="brand" href="#overview" data-view="overview" aria-label="90+ 比赛中心总览">
+          <span class="brand-mark">90+</span>
+          <span class="brand-copy">比赛中心</span>
+        </a>
+        <nav class="side-nav" aria-label="页面区域">
+          <a class="nav-item nav-item-active" href="#overview" data-view="overview">总览</a>
+          <a class="nav-item" href="#fixtures" data-view="fixtures">预测档案</a>
+          <a class="nav-item" href="#lifecycle" data-view="lifecycle">验收状态</a>
+          <a class="nav-item" href="#experiments" data-view="experiments">&#x6A21;&#x578B;&#x5BF9;&#x7167;</a>
+        </nav>
+        <div class="sidebar-footer">
+          <span class="data-dot" aria-hidden="true"></span>
+          <span>本地档案</span>
+        </div>
+      </aside>
+
+      <main class="main-content" id="overview">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow" id="page-eyebrow">PREDICTION ARCHIVE</p>
+            <h1 id="page-title">比赛中心</h1>
+          </div>
+          <div class="topbar-status" id="connection-status" aria-live="polite">
+            <span class="status-dot" aria-hidden="true"></span>
+            正在读取本地档案
+          </div>
+        </header>
+
+        <section class="hero-band" data-view-section="overview" aria-label="比赛中心主题画面">
+          <div class="hero-copy">
+            <p class="eyebrow">90 MINUTES + STOPPAGE TIME</p>
+            <h2>预测、验收、迭代</h2>
+            <p>所有赛事域独立保存；赛前快照与赛后核验可追溯。</p>
+          </div>
+          <p class="photo-credit">用户提供的 2026 世界杯球星海报，仅本地展示</p>
+        </section>
+
+        <section class="toolbar" data-view-section="fixtures" aria-label="档案筛选">
+          <label>
+            <span>赛事域</span>
+            <select id="competition-filter" name="competition_id">
+              <option value="">全部赛事域</option>
+            </select>
+          </label>
+          <label>
+            <span>生命周期</span>
+            <select id="lifecycle-filter" name="lifecycle_status">
+              <option value="">全部状态</option>
+              <option value="waiting_for_ft90_results">待录入 FT90 赛果</option>
+              <option value="ready_for_evaluation">可验收</option>
+              <option value="waiting_for_official_training_update">等待训练更新</option>
+              <option value="closed_loop_verified">闭环已核验</option>
+            </select>
+          </label>
+          <label class="search-control">
+            <span>查找球队</span>
+            <input id="team-search" type="search" placeholder="输入球队名称" autocomplete="off" />
+          </label>
+          <button id="refresh-button" type="button">刷新档案</button>
+        </section>
+
+        <section class="summary-grid" id="lifecycle" data-view-section="overview lifecycle" aria-label="赛事域状态汇总">
+          <div class="summary-panel summary-panel-accent">
+            <p>赛事域</p>
+            <strong id="competition-count">-</strong>
+          </div>
+          <div class="summary-panel">
+            <p>冻结快照</p>
+            <strong id="snapshot-count">-</strong>
+          </div>
+          <div class="summary-panel">
+            <p>待处理赛程</p>
+            <strong id="pending-count">-</strong>
+          </div>
+          <div class="summary-panel">
+            <p>闭环已核验</p>
+            <strong id="verified-count">-</strong>
+          </div>
+        </section>
+
+        <section class="workspace" id="fixtures" data-view-section="fixtures" aria-label="比赛预测档案">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow" id="workspace-eyebrow">FIXTURES</p>
+              <h2 id="workspace-title">比赛档案</h2>
+            </div>
+            <p id="fixture-count" class="fixture-count" aria-live="polite"></p>
+          </div>
+          <div class="fixture-layout">
+            <div class="fixture-list" id="fixture-list" aria-live="polite"></div>
+            <aside class="detail-panel" id="detail-panel" aria-live="polite">
+              <p class="detail-placeholder">选择一场比赛查看比分概率与档案记录。</p>
+            </aside>
+          </div>
+        </section>
+
+        <section class="lifecycle-workspace" data-view-section="lifecycle" aria-label="预测验收队列">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">VERIFICATION QUEUE</p>
+              <h2>待验收比赛</h2>
+            </div>
+            <p class="fixture-count">按生命周期状态排列</p>
+          </div>
+          <div class="lifecycle-board" id="lifecycle-board" aria-live="polite"></div>
+        </section>
+
+        <section class="experiment-workspace" data-view-section="experiments" aria-label="model comparison">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">MODEL COMPARISON</p>
+              <h2>&#x5B9E;&#x9A8C;&#x6A21;&#x578B;&#x5BF9;&#x7167;</h2>
+            </div>
+            <p class="fixture-count">&#x5B9E;&#x9A8C;&#x7ED3;&#x679C;&#x4EC5;&#x7528;&#x4E8E;&#x89C2;&#x5BDF;&#xFF0C;&#x4E0D;&#x53C2;&#x4E0E;&#x6B63;&#x5F0F;&#x9884;&#x6D4B;&#x3002;</p>
+          </div>
+          <div class="experiment-board" id="experiment-board" aria-live="polite"></div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

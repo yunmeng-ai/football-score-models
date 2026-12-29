@@ -1,0 +1,5 @@
+date,team_a,team_b,neutral,stage,competition_id,season,team_a_id,team_b_id,kickoff_utc
+2026-07-22,Aster,Harbor,false,regular-season-r15,k_league_1,2026-27,aster,harbor,2026-07-22T10:00:00Z
+2026-07-22,Bayview,Grove,false,regular-season-r15,k_league_1,2026-27,bayview,grove,2026-07-22T10:00:00Z
+2026-07-22,Cedar,Flint,false,regular-season-r15,k_league_1,2026-27,cedar,flint,2026-07-22T10:00:00Z
+2026-07-22,Dune,Elm,false,regular-season-r15,k_league_1,2026-27,dune,elm,2026-07-22T10:00:00Z

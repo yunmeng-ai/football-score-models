@@ -1,0 +1,5 @@
+date,team_a,team_b,neutral,venue,stage,team_a_rest_days,team_b_rest_days,team_a_elo,team_b_elo,team_a_fifa_points,team_b_fifa_points,team_a_recent_form,team_b_recent_form,team_a_xg_form,team_b_xg_form,odds_a,odds_draw,odds_b
+2026-06-11,Aster,Harbor,false,Demo Arena 1,group,6,6,1670,1530,1500,1360,6,5,1.45,1.28,2.35,3.3,3.2
+2026-06-11,Bayview,Grove,false,Demo Arena 2,group,6,6,1620,1700,1450,1530,6,5,1.45,1.28,2.35,3.3,3.2
+2026-06-11,Cedar,Flint,false,Demo Arena 3,group,6,6,1510,1570,1340,1400,6,5,1.45,1.28,2.35,3.3,3.2
+2026-06-11,Dune,Elm,false,Demo Arena 4,group,6,6,1490,1660,1320,1490,6,5,1.45,1.28,2.35,3.3,3.2

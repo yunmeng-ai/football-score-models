@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "profiles": [
+    {
+      "profile_id": "uefa_champions_league_qualifying",
+      "display_name": "UEFA Champions League Qualifying",
+      "team_type": "club",
+      "result_scope": "ft90",
+      "allowed_training_competitions": [
+        "uefa_champions_league_qualifying"
+      ],
+      "allowed_feature_sources": [
+        "club_domestic_form_snapshot",
+        "clubelo_pre_match_snapshot"
+      ],
+      "required_match_fields": [
+        "competition_id",
+        "season",
+        "team_a_id",
+        "team_b_id",
+        "kickoff_utc",
+        "result_scope"
+      ]
+    },
+    {
+      "profile_id": "k_league_1",
+      "display_name": "K League 1",
+      "team_type": "club",
+      "result_scope": "ft90",
+      "allowed_training_competitions": [
+        "k_league_1"
+      ],
+      "allowed_feature_sources": [
+        "k_league_official_match_timeline",
+        "k_league_domain_elo_pre_kickoff",
+        "k_league_home_away_strength"
+      ],
+      "required_match_fields": [
+        "competition_id",
+        "season",
+        "team_a_id",
+        "team_b_id",
+        "kickoff_utc",
+        "result_scope"
+      ],
+      "daily_cycle": {
+        "adapter_key": "k_league_1_official_sporttery",
+        "fixture_provider": "k_league_official_schedule",
+        "result_provider": "k_league_official_ft90",
+        "market_provider": "sporttery_fixed_bonus_history",
+        "horizon_hours": 72,
+        "status": "enabled"
+      }
+    },
+    {
+      "profile_id": "brazil_serie_a",
+      "display_name": "Brazilian Serie A",
+      "team_type": "club",
+      "result_scope": "ft90",
+      "allowed_training_competitions": [
+        "brazil_serie_a"
+      ],
+      "allowed_feature_sources": [
+        "espn_brazil_serie_a_match_summary",
+        "brazil_serie_a_home_away_strength"
+      ],
+      "required_match_fields": [
+        "competition_id",
+        "season",
+        "team_a_id",
+        "team_b_id",
+        "kickoff_utc",
+        "result_scope"
+      ],
+      "daily_cycle": {
+        "adapter_key": "brazil_serie_a_espn_sporttery",
+        "fixture_provider": "sporttery_brazil_serie_a_schedule",
+        "result_provider": "espn_brazil_serie_a",
+        "market_provider": "sporttery_fixed_bonus_history",
+        "horizon_hours": 72,
+        "status": "enabled"
+      }
+    },
+    {
+      "profile_id": "english_premier_league",
+      "display_name": "English Premier League",
+      "team_type": "club",
+      "result_scope": "ft90",
+      "allowed_training_competitions": [
+        "english_premier_league"
+      ],
+      "allowed_feature_sources": [
+        "espn_english_premier_league_match_summary",
+        "english_premier_league_home_away_strength"
+      ],
+      "required_match_fields": [
+        "competition_id",
+        "season",
+        "team_a_id",
+        "team_b_id",
+        "kickoff_utc",
+        "result_scope"
+      ]
+    },
+    {
+      "profile_id": "spanish_la_liga",
+      "display_name": "Spanish La Liga",
+      "team_type": "club",
+      "result_scope": "ft90",
+      "allowed_training_competitions": [
+        "spanish_la_liga"
+      ],
+      "allowed_feature_sources": [
+        "espn_spanish_la_liga_match_summary",
+        "spanish_la_liga_home_away_strength"
+      ],
+      "required_match_fields": [
+        "competition_id",
+        "season",
+        "team_a_id",
+        "team_b_id",
+        "kickoff_utc",
+        "result_scope"
+      ]
+    },
+    {
+      "profile_id": "italian_serie_a",
+      "display_name": "Italian Serie A",
+      "team_type": "club",
+      "result_scope": "ft90",
+      "allowed_training_competitions": [
+        "italian_serie_a"
+      ],
+      "allowed_feature_sources": [
+        "espn_italian_serie_a_match_summary",
+        "italian_serie_a_home_away_strength"
+      ],
+      "required_match_fields": [
+        "competition_id",
+        "season",
+        "team_a_id",
+        "team_b_id",
+        "kickoff_utc",
+        "result_scope"
+      ]
+    },
+    {
+      "profile_id": "german_bundesliga",
+      "display_name": "German Bundesliga",
+      "team_type": "club",
+      "result_scope": "ft90",
+      "allowed_training_competitions": [
+        "german_bundesliga"
+      ],
+      "allowed_feature_sources": [
+        "espn_german_bundesliga_match_summary",
+        "german_bundesliga_home_away_strength"
+      ],
+      "required_match_fields": [
+        "competition_id",
+        "season",
+        "team_a_id",
+        "team_b_id",
+        "kickoff_utc",
+        "result_scope"
+      ]
+    },
+    {
+      "profile_id": "french_ligue_1",
+      "display_name": "French Ligue 1",
+      "team_type": "club",
+      "result_scope": "ft90",
+      "allowed_training_competitions": [
+        "french_ligue_1"
+      ],
+      "allowed_feature_sources": [
+        "espn_french_ligue_1_match_summary",
+        "french_ligue_1_home_away_strength"
+      ],
+      "required_match_fields": [
+        "competition_id",
+        "season",
+        "team_a_id",
+        "team_b_id",
+        "kickoff_utc",
+        "result_scope"
+      ]
+    }
+  ]
+}

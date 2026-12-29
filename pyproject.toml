@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wc90"
+version = "0.1.0"
+description = "90-minute World Cup score forecasting with half-time and second-half distributions."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+notebook = ["jupyterlab>=4", "pandas>=2", "matplotlib>=3"]
+
+[project.scripts]
+wc90 = "wc90.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+wc90 = ["gui/*.html", "gui/*.css", "gui/*.js", "gui/*.json", "gui/assets/*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

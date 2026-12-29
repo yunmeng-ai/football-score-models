@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "record_type": "gui_team_display_names",
+  "teams": {
+    "k_league_1": {
+      "anyang": "FC \u5b89\u517b",
+      "bucheon": "\u5bcc\u5ddd FC 1995",
+      "daejeon-hana": "\u5927\u7530\u5e02\u6c11",
+      "gangwon": "\u6c5f\u539f FC",
+      "gimcheon": "\u91d1\u6cc9\u5c1a\u6b66",
+      "gwangju": "\u5149\u5dde FC",
+      "incheon": "\u4ec1\u5ddd\u8054",
+      "jeju": "\u6d4e\u5dde SK",
+      "jeonbuk": "\u5168\u5317\u73b0\u4ee3",
+      "pohang": "\u6d66\u9879\u94c1\u4eba",
+      "seoul": "FC \u9996\u5c14",
+      "ulsan": "\u851a\u5c71 HD"
+    },
+    "brazil_serie_a": {
+      "espn-10357": "\u6208\u4e9a\u5c3c\u4e9a\u7ade\u6280",
+      "espn-17313": "\u5e93\u4e9a\u5df4",
+      "espn-1936": "\u5df4\u897f\u56fd\u9645",
+      "espn-2022": "\u514b\u9c81\u585e\u7f57",
+      "espn-2026": "\u5723\u4fdd\u7f57",
+      "espn-2029": "\u5e15\u5c14\u6885\u62c9\u65af",
+      "espn-2674": "\u6851\u6258\u65af",
+      "espn-3395": "\u6208\u4e9a\u65af",
+      "espn-3445": "\u5f17\u9c81\u7c73\u5ae9\u585e",
+      "espn-3454": "\u74e6\u65af\u79d1\u8fbe\u4f3d\u9a6c",
+      "espn-3456": "\u79d1\u91cc\u8482\u5df4",
+      "espn-3457": "\u7ef4\u591a\u5229\u4e9a",
+      "espn-3458": "\u5df4\u62c9\u7eb3\u7ade\u6280",
+      "espn-4936": "\u96f7\u83ab",
+      "espn-6079": "\u5e03\u62c9\u5e72\u8482\u8bfa\u7ea2\u725b",
+      "espn-6086": "\u535a\u5854\u5f17\u6208",
+      "espn-6154": "\u7c73\u5185\u7f57\u7f8e\u6d32",
+      "espn-6270": "\u5c24\u6587\u56fe\u5fb7",
+      "espn-6272": "\u798f\u5854\u96f7\u8428",
+      "espn-6273": "\u683c\u96f7\u7c73\u5965",
+      "espn-7632": "\u7c73\u5185\u7f57\u7ade\u6280",
+      "espn-7635": "\u7d2f\u897f\u8153\u4f53\u80b2",
+      "espn-819": "\u5f17\u62c9\u95e8\u6208",
+      "espn-874": "\u79d1\u6797\u8482\u5b89",
+      "espn-9169": "\u7c73\u62c9\u7d22\u5c14",
+      "espn-9318": "\u6c99\u4f69\u79d1\u6069\u65af",
+      "espn-9967": "\u5df4\u4f0a\u4e9a",
+      "espn-9969": "\u585e\u963f\u62c9",
+      "espn-9971": "\u514b\u91cc\u4e18\u9a6c"
+    }
+  }
+}
